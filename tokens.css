@@ -49,7 +49,7 @@
   --space-20: 20px;
   --page-padding: 20px;  /* 화면 좌우 여백 */
   --card-padding: 16px;  /* 카드 안쪽 여백 */
-  --card-gap: 12px;      /* 카드 사이 간격 */
+  --card-gap: 8px;       /* 카드 사이 간격 */
 
   /* 모서리 둥글기 */
   --radius-card: 12px;
