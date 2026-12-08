@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>건강 기록 내역</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="phone">
+  <div class="top">
+    <header class="header">
+      <button class="icon-btn" aria-label="뒤로">←</button>
+      <h1>건강 기록 내역</h1>
+      <button class="icon-btn" aria-label="검색">⌕</button>
+    </header>
+
+    <nav class="chips">
+      <span class="chip is-selected">전체</span>
+      <span class="chip">증상</span>
+      <span class="chip">병원</span>
+      <span class="chip">약</span>
+      <span class="chip">메모</span>
+    </nav>
+
+    <div class="filter">
+      <label><input type="checkbox"> <span class="star">★</span> 즐겨찾기만 모아보기</label>
+      <span>최신 등록 순 ▾</span>
+    </div>
+  </div>
+
+  <section class="list">
+    <article class="card">
+      <div class="card-head">
+        <span class="badge" style="background: var(--cat-symptom)"></span>
+        <span class="cat">증상</span><span class="date">2024. 1. 12.</span>
+        <span class="fav">☆</span><span class="more">⋮</span>
+      </div>
+      <div class="card-body"><div><p class="title">두통·미열</p></div></div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <span class="badge" style="background: var(--cat-test)"></span>
+        <span class="cat">요단백 검사</span><span class="date">2024. 1. 10.</span>
+        <span class="fav is-on">★</span><span class="more">⋮</span>
+      </div>
+      <div class="card-body"><div>
+        <p class="title">정기 소변 검사</p>
+        <p class="desc">단백뇨 +/- (정상) · 체중 67.5kg</p>
+      </div></div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <span class="badge" style="background: var(--cat-memo)"></span>
+        <span class="cat">메모</span><span class="date">2024. 1. 9.</span>
+        <span class="fav">☆</span><span class="more">⋮</span>
+      </div>
+      <div class="card-body"><div>
+        <p class="title">식단 메모</p>
+        <p class="desc">저염식 3일째, 부기가 줄어듦</p>
+      </div></div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <span class="badge" style="background: var(--cat-hospital)"></span>
+        <span class="cat">병원</span><span class="date">2024. 1. 8.</span>
+        <span class="fav">☆</span><span class="more">⋮</span>
+      </div>
+      <div class="card-body">
+        <div>
+          <p class="title">신장내과 정기 진료</p>
+          <p class="desc">혈압 128/82 · 다음 예약 1월 24일</p>
+        </div>
+        <img class="thumb" src="images/clinic.svg" alt="진료 사진">
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <span class="badge" style="background: var(--cat-medicine)"></span>
+        <span class="cat">약</span><span class="date">2024. 1. 8.</span>
+        <span class="fav">☆</span><span class="more">⋮</span>
+      </div>
+      <p class="alarm">⏱ 약 알림 켬</p>
+      <div class="card-body">
+        <div><p class="title">아침 약 복용</p></div>
+        <img class="thumb" src="images/meal.svg" alt="식사 사진">
+      </div>
+    </article>
+  </section>
+
+  <button class="fab" aria-label="기록 추가">+</button>
+</main>
+</body>
+</html>

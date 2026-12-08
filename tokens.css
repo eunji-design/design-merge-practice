@@ -1,0 +1,58 @@
+/* ============================================
+   디자인 토큰 (Figma 변수와 같은 이름·값)
+   색·간격·폰트를 바꾸려면 여기 숫자만 고치면 됩니다.
+   ============================================ */
+:root {
+  /* 컬러 - 텍스트 */
+  --text-primary: #3b4453;
+  --text-secondary: #697383;
+  --text-inverted: #fbfcfd;
+
+  /* 컬러 - 아이콘 */
+  --icn-primary: #3b4453;
+  --icn-secondary: #697383;
+  --icn-tertiary: #a4adbb;
+  --icn-disabled: #b4bcc7;
+
+  /* 컬러 - 배경·카드·선 */
+  --bg-primary: #ffffff;
+  --bg-quaternary: #f1f3f7;   /* 목록 뒤 회색 배경 */
+  --card-primary: #ffffff;
+  --line-primary: #e6e9ef;
+  --line-secondary: #f1f3f7;
+
+  /* 컬러 - 강조 */
+  --chip-selected-bg: #3b4453;
+  --star-on: #ffa800;          /* 즐겨찾기 별 */
+  --fab-bg: #00aa63;           /* + 버튼 */
+
+  /* 카테고리 아이콘 색 */
+  --cat-symptom: #ff6b6b;
+  --cat-test: #2cc5bf;
+  --cat-memo: #4a9cf5;
+  --cat-hospital: #59b734;
+  --cat-medicine: #ffa800;
+
+  /* 폰트 */
+  --font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+  --letter-spacing: -0.3px;
+  --fs-16: 16px;  /* 헤더 제목 */
+  --fs-15: 15px;  /* 카드 제목 */
+  --fs-14: 14px;  /* 칩, 카드 설명 */
+  --fs-13: 13px;  /* 날짜, 필터 */
+
+  /* 간격 */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --page-padding: 20px;  /* 화면 좌우 여백 */
+  --card-padding: 16px;  /* 카드 안쪽 여백 */
+  --card-gap: 12px;      /* 카드 사이 간격 */
+
+  /* 모서리 둥글기 */
+  --radius-card: 12px;
+  --radius-chip: 999px;
+  --radius-image: 8px;
+}
